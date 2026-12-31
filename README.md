@@ -32,9 +32,3 @@ Output (printed one number per line):
 
 It always makes n(n-1)/2 comparisons, even on sorted input. For these 9 elements that is 36 comparisons, and since the input is fully reversed, also 36 swaps.
 
-## Run it
-
-    g++ "bubble sort in C++.cpp" -o sort
-    ./sort
-
-On Windows, run `.\sort.exe` instead of `./sort`.
